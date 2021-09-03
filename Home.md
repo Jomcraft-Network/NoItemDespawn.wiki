@@ -1,6 +1,3 @@
-## NoItemDespawn
-
-
 NoItemDespawn is a Minecraft Forge mod created by the Jomcraft Network development team.
 
 ### Overview
