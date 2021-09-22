@@ -1,1 +1,1 @@
-This Wiki only presents certain aspects of the provided software which might be subject to change. We do not grant and type of warranty.
+This Wiki only presents certain aspects of the provided software which might be subject to change. We do not grant any type of warranty.
